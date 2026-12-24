@@ -1,0 +1,7 @@
+period,group,change,low,high,share_of_draws_below_zero
+Quarter,Hy-Vee,-0.006588,-0.012530,-0.001758,0.997400
+Quarter,Everyone else,-0.001040,-0.003323,0.001070,0.829200
+Quarter,Difference,-0.005548,-0.011737,-0.000177,0.978700
+Last 12 months,Hy-Vee,-0.007644,-0.011084,-0.004848,1.000000
+Last 12 months,Everyone else,-0.000801,-0.002230,0.000471,0.882700
+Last 12 months,Difference,-0.006843,-0.010546,-0.003717,1.000000

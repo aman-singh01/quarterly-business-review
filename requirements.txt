@@ -1,0 +1,7 @@
+duckdb==2.0.1
+pandas
+openpyxl
+python-pptx
+python-docx
+matplotlib
+pytest
