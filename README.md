@@ -28,7 +28,7 @@ The biggest lost customer was not lost. A store in West Des Moines got a new acc
 ## Three questions a sales head would ask
 
 - **Did rivals just cut prices?** No. The state charges every store the same price. On the same bourbons, rivals' prices at Hy-Vee moved -0.3%. Bottles that got cheaper added only $10,000. The gain came from a changed range, such as 1847 Bourbon (new, $102,000).
-- **Could it be luck?** I redrew the stores 10,000 times. Over 12 months, share at Hy-Vee fell 0.68 points more than elsewhere, with a 95% range of 0.37 to 1.05. This quarter alone is a close call.
+- **Could it be luck?** I redrew the stores 10,000 times. Over 12 months, core share (limited releases left out) at Hy-Vee fell 0.68 points more than elsewhere, with a 95% range of 0.37 to 1.05. This quarter alone is a close call.
 - **How good is the forecast?** On past quarters it missed by 2.7% one quarter ahead and 3.1% two ahead. Assuming no change missed by 5.3% and 5.7%.
 
 ## Run it
